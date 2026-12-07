@@ -1,0 +1,1452 @@
+{
+  "version": 1,
+  "gameTitle": "FENIX FIGHT 3D",
+  "roster": [
+    {
+      "id": "manu",
+      "name": "MANU",
+      "title": "El Guardián del Bosque",
+      "portrait": "assets/skins/manu.jpg",
+      "thumb": "assets/thumbs/manu.jpg",
+      "palette": {
+        "skin": "#d9a273",
+        "hair": "#2b211c",
+        "top": "#e8c33a",
+        "bottom": "#3a3f46",
+        "shoe": "#23262b",
+        "accent": "#d33a2c",
+        "inner": "#e9e9ec"
+      },
+      "hair": "short",
+      "accessory": "none",
+      "scale": 1.04,
+      "stats": {
+        "hp": 1080,
+        "speed": 4.5,
+        "power": 1.12,
+        "defense": 1.08,
+        "regen": 4.2
+      },
+      "normals": {
+        "name": "Hachazo",
+        "color": "#ffb347",
+        "fx": "spark"
+      },
+      "specials": [
+        {
+          "n": "¡Tronco va!",
+          "t": "projectile",
+          "d": 95,
+          "c": 25,
+          "col": "#8a5a2b",
+          "shape": "log",
+          "txt": "Tira un árbol entero por los aires."
+        },
+        {
+          "n": "Motosierra",
+          "t": "rush",
+          "d": 130,
+          "c": 40,
+          "col": "#ff7a18",
+          "shape": "saw",
+          "txt": "Arremetida con motosierra y chispas."
+        }
+      ],
+      "ultimate": {
+        "n": "El Bosque Cae",
+        "t": "summon",
+        "d": 300,
+        "col": "#4caf50",
+        "shape": "tree",
+        "hits": 6,
+        "txt": "El bosque completo se desploma sobre el rival."
+      },
+      "quote": "Cálculo de caída perfecto.",
+      "victory": "flex",
+      "outfit": "jacket",
+      "height": 1.02,
+      "build": 1.08,
+      "battleSprite": "assets/battle-sprites/manu.png",
+      "battleSpriteAspect": 0.5082,
+      "model3d": "assets/models/manu_3d_pilot_replacement_rigged.glb"
+    },
+    {
+      "id": "manin",
+      "name": "MANIN",
+      "title": "La Mente Fría",
+      "portrait": "assets/skins/manin.jpg",
+      "thumb": "assets/thumbs/manin.jpg",
+      "palette": {
+        "skin": "#c98f63",
+        "hair": "#1d1a18",
+        "top": "#2b3b52",
+        "bottom": "#22262e",
+        "shoe": "#17191d",
+        "accent": "#48b0ff",
+        "inner": "#e9e9ec"
+      },
+      "hair": "slick",
+      "accessory": "glasses",
+      "scale": 1.0,
+      "stats": {
+        "hp": 950,
+        "speed": 5.0,
+        "power": 1.02,
+        "defense": 0.95,
+        "regen": 5.2
+      },
+      "normals": {
+        "name": "Cálculo",
+        "color": "#48b0ff",
+        "fx": "numbers"
+      },
+      "specials": [
+        {
+          "n": "Cálculo Mortal",
+          "t": "buff",
+          "d": 0,
+          "c": 25,
+          "col": "#48b0ff",
+          "shape": "calc",
+          "dur": 8,
+          "txt": "Calcula cada ángulo: +35% de daño por 8s."
+        },
+        {
+          "n": "Anteojos Shuriken",
+          "t": "projectile",
+          "d": 105,
+          "c": 40,
+          "col": "#8fd8ff",
+          "shape": "shuriken",
+          "txt": "Lanza sus anteojos como shuriken."
+        }
+      ],
+      "ultimate": {
+        "n": "Cadena Veloz",
+        "t": "rush",
+        "d": 290,
+        "col": "#48b0ff",
+        "shape": "chain",
+        "hits": 8,
+        "txt": "Cadena de golpes calculada al milímetro."
+      },
+      "quote": "Todo estaba calculado.",
+      "victory": "adjustGlasses",
+      "outfit": "coat",
+      "height": 1.0,
+      "build": 1.0
+    },
+    {
+      "id": "jp",
+      "name": "JP",
+      "title": "El Suertudo",
+      "portrait": "assets/skins/jp.jpg",
+      "thumb": "assets/thumbs/jp.jpg",
+      "palette": {
+        "skin": "#d6a077",
+        "hair": "#241d19",
+        "top": "#2c4a78",
+        "bottom": "#4a5a72",
+        "shoe": "#1b1e24",
+        "accent": "#f2c14e",
+        "inner": "#e9e9ec"
+      },
+      "hair": "short",
+      "accessory": "none",
+      "scale": 1.0,
+      "stats": {
+        "hp": 980,
+        "speed": 5.2,
+        "power": 1.0,
+        "defense": 0.95,
+        "regen": 5.0
+      },
+      "normals": {
+        "name": "Tarjetazo",
+        "color": "#f2c14e",
+        "fx": "cards"
+      },
+      "specials": [
+        {
+          "n": "Reparto de Tarjetas",
+          "t": "projectile",
+          "d": 90,
+          "c": 25,
+          "col": "#f2c14e",
+          "shape": "card",
+          "txt": "Abanico de tarjetas afiladas."
+        },
+        {
+          "n": "Reloj Cegador",
+          "t": "aoe",
+          "d": 60,
+          "c": 40,
+          "col": "#fff2a8",
+          "shape": "clock",
+          "st": "blind",
+          "dur": 3,
+          "txt": "El brillo del reloj deja al rival cegado."
+        }
+      ],
+      "ultimate": {
+        "n": "Auto Deportivo",
+        "t": "rush",
+        "d": 300,
+        "col": "#e63946",
+        "shape": "car",
+        "hits": 5,
+        "txt": "Entra con el auto deportivo a toda velocidad."
+      },
+      "quote": "Qué rico ganar, ¿cachai?",
+      "victory": "flex",
+      "outfit": "jacket",
+      "height": 1.0,
+      "build": 1.02,
+      "battleSprite": "assets/battle-sprites/jp.png",
+      "battleSpriteAspect": 0.4486
+    },
+    {
+      "id": "marrio",
+      "name": "MARRIO",
+      "title": "El Imparable",
+      "portrait": "assets/skins/marrio.jpg",
+      "thumb": "assets/thumbs/marrio.jpg",
+      "palette": {
+        "skin": "#cf9668",
+        "hair": "#1c1714",
+        "top": "#4a3f36",
+        "bottom": "#2f343c",
+        "shoe": "#1a1c20",
+        "accent": "#ff5d3b",
+        "inner": "#e9e9ec"
+      },
+      "hair": "spiky",
+      "accessory": "none",
+      "scale": 1.06,
+      "stats": {
+        "hp": 1050,
+        "speed": 4.7,
+        "power": 1.1,
+        "defense": 1.0,
+        "regen": 4.4
+      },
+      "normals": {
+        "name": "Con Todo",
+        "color": "#ff5d3b",
+        "fx": "spark"
+      },
+      "specials": [
+        {
+          "n": "Combo con Todo",
+          "t": "rush",
+          "d": 115,
+          "c": 25,
+          "col": "#ff5d3b",
+          "shape": "fist",
+          "txt": "Se lanza con todo lo que tiene."
+        },
+        {
+          "n": "Abrazo Que Empuja",
+          "t": "aoe",
+          "d": 85,
+          "c": 40,
+          "col": "#ffa07a",
+          "shape": "hug",
+          "st": "push",
+          "dur": 1,
+          "txt": "Un abrazo cariñoso... y un empujón."
+        }
+      ],
+      "ultimate": {
+        "n": "Ondas Arcoíris",
+        "t": "beam",
+        "d": 310,
+        "col": "#ff4fd8",
+        "shape": "rainbow",
+        "hits": 5,
+        "txt": "Descarga un arcoíris de energía pura."
+      },
+      "quote": "¡Vamos con todo!",
+      "victory": "flex",
+      "outfit": "vest",
+      "height": 1.01,
+      "build": 1.14,
+      "battleSprite": "assets/battle-sprites/marrio.png",
+      "battleSpriteAspect": 0.5151
+    },
+    {
+      "id": "mati",
+      "name": "MATI",
+      "title": "La Voz del Pueblo",
+      "portrait": "assets/skins/mati.jpg",
+      "thumb": "assets/thumbs/mati.jpg",
+      "palette": {
+        "skin": "#c78e60",
+        "hair": "#211a16",
+        "top": "#3d4a3a",
+        "bottom": "#2b3038",
+        "shoe": "#191b1f",
+        "accent": "#e04b4b",
+        "inner": "#e9e9ec"
+      },
+      "hair": "ponytail",
+      "accessory": "headband",
+      "scale": 1.02,
+      "stats": {
+        "hp": 1000,
+        "speed": 4.8,
+        "power": 1.02,
+        "defense": 1.0,
+        "regen": 4.8
+      },
+      "normals": {
+        "name": "Puño Sindical",
+        "color": "#e04b4b",
+        "fx": "spark"
+      },
+      "specials": [
+        {
+          "n": "Huelga",
+          "t": "aoe",
+          "d": 70,
+          "c": 25,
+          "col": "#e04b4b",
+          "shape": "strike",
+          "st": "freeze",
+          "dur": 1.6,
+          "txt": "Congela al rival con una huelga general."
+        },
+        {
+          "n": "Puño con Onda",
+          "t": "projectile",
+          "d": 105,
+          "c": 40,
+          "col": "#ff8a5c",
+          "shape": "wave",
+          "txt": "Onda de choque que cruza la arena."
+        }
+      ],
+      "ultimate": {
+        "n": "La Multitud",
+        "t": "summon",
+        "d": 300,
+        "col": "#ffd166",
+        "shape": "crowd",
+        "hits": 7,
+        "txt": "El pueblo entero entra a la pelea."
+      },
+      "quote": "Los medios de producción ahora son míos.",
+      "victory": "raiseFist",
+      "outfit": "vest",
+      "height": 0.99,
+      "build": 0.99,
+      "battleSprite": "assets/battle-sprites/mati.png",
+      "battleSpriteAspect": 0.5242
+    },
+    {
+      "id": "tata",
+      "name": "TATA",
+      "title": "La Reina de la Pasarela",
+      "portrait": "assets/skins/tata.jpg",
+      "thumb": "assets/thumbs/tata.jpg",
+      "palette": {
+        "skin": "#d8a276",
+        "hair": "#241b17",
+        "top": "#22222a",
+        "bottom": "#ff5fa2",
+        "shoe": "#f7f2e8",
+        "accent": "#ff5fa2",
+        "inner": "#e9e9ec"
+      },
+      "hair": "bun",
+      "accessory": "none",
+      "scale": 0.98,
+      "stats": {
+        "hp": 960,
+        "speed": 5.4,
+        "power": 0.98,
+        "defense": 0.92,
+        "regen": 5.4
+      },
+      "normals": {
+        "name": "Pasarela",
+        "color": "#ff5fa2",
+        "fx": "sparkle"
+      },
+      "specials": [
+        {
+          "n": "Mirada Que Desconcentra",
+          "t": "aoe",
+          "d": 55,
+          "c": 25,
+          "col": "#ff5fa2",
+          "shape": "gaze",
+          "st": "confuse",
+          "dur": 3.5,
+          "txt": "Una mirada que le desordena todo."
+        },
+        {
+          "n": "Giro de Viento",
+          "t": "aoe",
+          "d": 95,
+          "c": 40,
+          "col": "#b8f2ff",
+          "shape": "tornado",
+          "st": "push",
+          "dur": 1,
+          "txt": "Gira y lanza al rival por los aires."
+        }
+      ],
+      "ultimate": {
+        "n": "Pasarela de Luces",
+        "t": "beam",
+        "d": 295,
+        "col": "#ff8ad8",
+        "shape": "spotlight",
+        "hits": 4,
+        "txt": "El escenario se enciende y el rival queda en el centro."
+      },
+      "quote": "Ni te diste cuenta.",
+      "victory": "pose",
+      "outfit": "shorts",
+      "height": 0.96,
+      "build": 0.93,
+      "battleSprite": "assets/battle-sprites/tata.png",
+      "battleSpriteAspect": 0.6148
+    },
+    {
+      "id": "gaston",
+      "name": "GASTÓN",
+      "title": "El Faro Humano",
+      "portrait": "assets/skins/gaston.jpg",
+      "thumb": "assets/thumbs/gaston.jpg",
+      "palette": {
+        "skin": "#d3a077",
+        "hair": "#c9c2b4",
+        "top": "#3c3a34",
+        "bottom": "#5b5a4e",
+        "shoe": "#26251f",
+        "accent": "#ffe066",
+        "inner": "#e9e9ec"
+      },
+      "hair": "bald",
+      "accessory": "beard",
+      "scale": 1.05,
+      "stats": {
+        "hp": 1000,
+        "speed": 4.9,
+        "power": 1.05,
+        "defense": 1.0,
+        "regen": 4.6
+      },
+      "normals": {
+        "name": "Destello",
+        "color": "#ffe066",
+        "fx": "flash"
+      },
+      "specials": [
+        {
+          "n": "Destello",
+          "t": "aoe",
+          "d": 60,
+          "c": 25,
+          "col": "#fff6c2",
+          "shape": "flash",
+          "st": "blind",
+          "dur": 3.2,
+          "txt": "Un flash que deja al rival viendo estrellitas."
+        },
+        {
+          "n": "Cabezazo",
+          "t": "rush",
+          "d": 120,
+          "c": 40,
+          "col": "#ffe066",
+          "shape": "head",
+          "txt": "Cabezazo con todo el peso de la luz."
+        }
+      ],
+      "ultimate": {
+        "n": "Rayo de Luz",
+        "t": "beam",
+        "d": 305,
+        "col": "#fff2a8",
+        "shape": "ray",
+        "hits": 3,
+        "txt": "Un rayo de luz directo al pecho."
+      },
+      "quote": "Me veo brillante, ¿no?",
+      "victory": "flex",
+      "outfit": "suit",
+      "height": 1.04,
+      "build": 1.1,
+      "battleSprite": "assets/battle-sprites/gaston.png",
+      "battleSpriteAspect": 0.545
+    },
+    {
+      "id": "pitu",
+      "name": "PITU",
+      "title": "La Jefa",
+      "portrait": "assets/skins/pitu.jpg",
+      "thumb": "assets/thumbs/pitu.jpg",
+      "palette": {
+        "skin": "#d2a07a",
+        "hair": "#2a211c",
+        "top": "#8a8f96",
+        "bottom": "#3a4a63",
+        "shoe": "#23262b",
+        "accent": "#3fa7d6",
+        "inner": "#e9e9ec"
+      },
+      "hair": "short",
+      "accessory": "none",
+      "scale": 1.02,
+      "stats": {
+        "hp": 1020,
+        "speed": 4.7,
+        "power": 1.06,
+        "defense": 1.02,
+        "regen": 4.6
+      },
+      "normals": {
+        "name": "Orden Directa",
+        "color": "#3fa7d6",
+        "fx": "spark"
+      },
+      "specials": [
+        {
+          "n": "Orden Directa",
+          "t": "buff",
+          "d": 0,
+          "c": 25,
+          "col": "#3fa7d6",
+          "shape": "order",
+          "dur": 8,
+          "txt": "Da la orden: +35% de daño por 8s."
+        },
+        {
+          "n": "Grito que Empuja",
+          "t": "aoe",
+          "d": 80,
+          "c": 40,
+          "col": "#7fd8ff",
+          "shape": "shout",
+          "st": "push",
+          "dur": 1,
+          "txt": "Un grito que manda al rival a la otra punta."
+        }
+      ],
+      "ultimate": {
+        "n": "Cadena de Mando",
+        "t": "rush",
+        "d": 290,
+        "col": "#3fa7d6",
+        "shape": "chain",
+        "hits": 7,
+        "txt": "Golpes en cadena, uno por cada orden."
+      },
+      "quote": "Fin de la discusión.",
+      "victory": "armsCrossed",
+      "outfit": "hoodie",
+      "height": 1.01,
+      "build": 1.03,
+      "battleSprite": "assets/battle-sprites/pitu.png",
+      "battleSpriteAspect": 0.4881
+    },
+    {
+      "id": "tio_rene",
+      "name": "TÍO RENÉ",
+      "title": "El Sabio del Asado",
+      "portrait": "assets/skins/tio_rene.jpg",
+      "thumb": "assets/thumbs/tio_rene.jpg",
+      "palette": {
+        "skin": "#c99a72",
+        "hair": "#b9b2a6",
+        "top": "#4a5a6a",
+        "bottom": "#6a6a5c",
+        "shoe": "#2b2a26",
+        "accent": "#d98b3a",
+        "inner": "#e9e9ec"
+      },
+      "hair": "short",
+      "accessory": "beard",
+      "scale": 1.05,
+      "stats": {
+        "hp": 1060,
+        "speed": 4.4,
+        "power": 1.0,
+        "defense": 1.1,
+        "regen": 4.8
+      },
+      "normals": {
+        "name": "Consejo",
+        "color": "#d98b3a",
+        "fx": "smoke"
+      },
+      "specials": [
+        {
+          "n": "Consejo Sabio",
+          "t": "buff",
+          "d": 0,
+          "c": 25,
+          "col": "#8fd694",
+          "shape": "heal",
+          "dur": 2,
+          "txt": "Frena al rival y recupera 120 de vida."
+        },
+        {
+          "n": "Asado Que Quema",
+          "t": "projectile",
+          "d": 100,
+          "c": 40,
+          "col": "#ff6b2c",
+          "shape": "fire",
+          "st": "burn",
+          "dur": 4,
+          "txt": "Lanza un carbón encendido que quema."
+        }
+      ],
+      "ultimate": {
+        "n": "El Sermón",
+        "t": "aoe",
+        "d": 280,
+        "col": "#ffd166",
+        "shape": "sermon",
+        "st": "stun",
+        "dur": 2.2,
+        "txt": "Un sermón que aturde a toda la arena."
+      },
+      "quote": "Esto se resuelve con calma.",
+      "victory": "armsCrossed",
+      "outfit": "vest",
+      "height": 1.03,
+      "build": 1.06,
+      "battleSprite": "assets/battle-sprites/tio_rene.png",
+      "battleSpriteAspect": 0.5597
+    },
+    {
+      "id": "rafa",
+      "name": "RAFA",
+      "title": "El Pastor",
+      "portrait": "assets/skins/rafa.jpg",
+      "thumb": "assets/thumbs/rafa.jpg",
+      "palette": {
+        "skin": "#c9956c",
+        "hair": "#b7b0a4",
+        "top": "#26262e",
+        "bottom": "#3a3a42",
+        "shoe": "#1c1c22",
+        "accent": "#c0392b",
+        "inner": "#e9e9ec"
+      },
+      "hair": "long",
+      "accessory": "scarf",
+      "scale": 1.03,
+      "stats": {
+        "hp": 1040,
+        "speed": 4.6,
+        "power": 1.03,
+        "defense": 1.05,
+        "regen": 4.7
+      },
+      "normals": {
+        "name": "Bendición",
+        "color": "#ffe9a8",
+        "fx": "holy"
+      },
+      "specials": [
+        {
+          "n": "Agua Bendita",
+          "t": "projectile",
+          "d": 95,
+          "c": 25,
+          "col": "#9fe8ff",
+          "shape": "water",
+          "txt": "Un chorro de agua bendita a presión."
+        },
+        {
+          "n": "Sermón Aturde",
+          "t": "aoe",
+          "d": 70,
+          "c": 40,
+          "col": "#ffe9a8",
+          "shape": "sermon",
+          "st": "stun",
+          "dur": 1.6,
+          "txt": "Sermón que deja al rival aturdido."
+        }
+      ],
+      "ultimate": {
+        "n": "Campanas del Área",
+        "t": "aoe",
+        "d": 285,
+        "col": "#ffd166",
+        "shape": "bells",
+        "hits": 4,
+        "txt": "Las campanas resuenan y castigan toda la arena."
+      },
+      "quote": "Que Dios te perdone, yo no.",
+      "victory": "cross",
+      "outfit": "coat",
+      "height": 1.02,
+      "build": 1.0,
+      "battleSprite": "assets/battle-sprites/rafa.png",
+      "battleSpriteAspect": 0.5514
+    },
+    {
+      "id": "cesar",
+      "name": "CÉSAR",
+      "title": "El Filósofo",
+      "portrait": "assets/skins/cesar.jpg",
+      "thumb": "assets/thumbs/cesar.jpg",
+      "palette": {
+        "skin": "#c99a70",
+        "hair": "#2a211c",
+        "top": "#4b3b34",
+        "bottom": "#2f3a46",
+        "shoe": "#1d1f24",
+        "accent": "#9b8cff",
+        "inner": "#e9e9ec"
+      },
+      "hair": "long",
+      "accessory": "beard",
+      "scale": 1.01,
+      "stats": {
+        "hp": 980,
+        "speed": 4.8,
+        "power": 1.0,
+        "defense": 0.98,
+        "regen": 4.8
+      },
+      "normals": {
+        "name": "Duda",
+        "color": "#9b8cff",
+        "fx": "question"
+      },
+      "specials": [
+        {
+          "n": "Pregunta Existencial",
+          "t": "aoe",
+          "d": 55,
+          "c": 25,
+          "col": "#9b8cff",
+          "shape": "question",
+          "st": "confuse",
+          "dur": 4,
+          "txt": "¿Ser o no ser? El rival queda confundido."
+        },
+        {
+          "n": "Silogismo",
+          "t": "projectile",
+          "d": 95,
+          "c": 40,
+          "col": "#c9b8ff",
+          "shape": "orb",
+          "txt": "Una conclusión lógica lanzada a la cara."
+        }
+      ],
+      "ultimate": {
+        "n": "Ser o No Ser",
+        "t": "aoe",
+        "d": 275,
+        "col": "#b8a8ff",
+        "shape": "orb",
+        "hits": 5,
+        "txt": "La duda existencial hecha explosión."
+      },
+      "quote": "Ser o no ser… derrotado.",
+      "victory": "think",
+      "outfit": "coat",
+      "height": 1.0,
+      "build": 1.0,
+      "battleSprite": "assets/battle-sprites/cesar.png",
+      "battleSpriteAspect": 0.5011
+    },
+    {
+      "id": "juanito",
+      "name": "JUANITO",
+      "title": "El Camionero",
+      "portrait": "assets/skins/juanito.jpg",
+      "thumb": "assets/thumbs/juanito.jpg",
+      "palette": {
+        "skin": "#c98f63",
+        "hair": "#241d19",
+        "top": "#4a6a4a",
+        "bottom": "#3b4c6b",
+        "shoe": "#2a211c",
+        "accent": "#e0b03a",
+        "inner": "#e9e9ec"
+      },
+      "hair": "cap",
+      "accessory": "none",
+      "scale": 1.05,
+      "stats": {
+        "hp": 1060,
+        "speed": 4.5,
+        "power": 1.05,
+        "defense": 1.08,
+        "regen": 4.4
+      },
+      "normals": {
+        "name": "Bloqueo de Ruta",
+        "color": "#e0b03a",
+        "fx": "dust"
+      },
+      "specials": [
+        {
+          "n": "Camión Atropella",
+          "t": "summon",
+          "d": 140,
+          "c": 25,
+          "col": "#d9d9d9",
+          "shape": "truck",
+          "txt": "Un camión entra a la arena sin frenos."
+        },
+        {
+          "n": "Bloqueo",
+          "t": "buff",
+          "d": 0,
+          "c": 40,
+          "col": "#8fd694",
+          "shape": "guard",
+          "dur": 8,
+          "txt": "Cierra el paso: +60% defensa por 8s."
+        }
+      ],
+      "ultimate": {
+        "n": "Hoy No Hay Paso",
+        "t": "rush",
+        "d": 285,
+        "col": "#e0b03a",
+        "shape": "truck",
+        "hits": 4,
+        "txt": "Embiste con el camión y bloquea toda salida."
+      },
+      "quote": "Hoy no hay paso, compadre.",
+      "victory": "armsCrossed",
+      "outfit": "jacket",
+      "height": 1.04,
+      "build": 1.06,
+      "battleSprite": "assets/battle-sprites/juanito.png",
+      "battleSpriteAspect": 0.4838
+    },
+    {
+      "id": "alonso",
+      "name": "ALONSO",
+      "title": "El Galán",
+      "portrait": "assets/skins/alonso.jpg",
+      "thumb": "assets/thumbs/alonso.jpg",
+      "palette": {
+        "skin": "#d3a077",
+        "hair": "#241d19",
+        "top": "#2b2b33",
+        "bottom": "#3a3a44",
+        "shoe": "#1b1b20",
+        "accent": "#ff7ab8",
+        "inner": "#e9e9ec"
+      },
+      "hair": "slick",
+      "accessory": "none",
+      "scale": 1.0,
+      "stats": {
+        "hp": 950,
+        "speed": 5.3,
+        "power": 0.98,
+        "defense": 0.92,
+        "regen": 5.4
+      },
+      "normals": {
+        "name": "Golpe de Vista",
+        "color": "#ff7ab8",
+        "fx": "sparkle"
+      },
+      "specials": [
+        {
+          "n": "Guiño Fatal",
+          "t": "aoe",
+          "d": 50,
+          "c": 25,
+          "col": "#ff7ab8",
+          "shape": "wink",
+          "st": "confuse",
+          "dur": 4,
+          "txt": "Un guiño que desconcentra a cualquiera."
+        },
+        {
+          "n": "Golpe de Elegancia",
+          "t": "rush",
+          "d": 110,
+          "c": 40,
+          "col": "#ffb8d8",
+          "shape": "fist",
+          "txt": "Se acerca con una elegancia letal."
+        }
+      ],
+      "ultimate": {
+        "n": "Era Inevitable",
+        "t": "beam",
+        "d": 280,
+        "col": "#ff9ac8",
+        "shape": "ray",
+        "hits": 4,
+        "txt": "Un destello rosado que no perdona."
+      },
+      "quote": "Era inevitable.",
+      "victory": "pose",
+      "outfit": "suit",
+      "height": 1.0,
+      "build": 1.0,
+      "battleSprite": "assets/battle-sprites/alonso.png",
+      "battleSpriteAspect": 0.5114
+    },
+    {
+      "id": "rosita",
+      "name": "ROSITA",
+      "title": "La Matriarca",
+      "portrait": "assets/skins/rosita.jpg",
+      "thumb": "assets/thumbs/rosita.jpg",
+      "palette": {
+        "skin": "#d0a07a",
+        "hair": "#cfc8bc",
+        "top": "#2f2f38",
+        "bottom": "#3f3f48",
+        "shoe": "#22222a",
+        "accent": "#e85d8a",
+        "inner": "#e9e9ec"
+      },
+      "hair": "long",
+      "accessory": "sash",
+      "scale": 0.97,
+      "stats": {
+        "hp": 970,
+        "speed": 5.1,
+        "power": 1.0,
+        "defense": 0.95,
+        "regen": 5.0
+      },
+      "normals": {
+        "name": "Chancletazo",
+        "color": "#e85d8a",
+        "fx": "smack"
+      },
+      "specials": [
+        {
+          "n": "Chancletazo",
+          "t": "projectile",
+          "d": 100,
+          "c": 25,
+          "col": "#ff8fb1",
+          "shape": "flipflop",
+          "txt": "La chancleta vuela con puntería infalible."
+        },
+        {
+          "n": "Sopaipillas",
+          "t": "aoe",
+          "d": 80,
+          "c": 40,
+          "col": "#e8b04a",
+          "shape": "sopaipilla",
+          "st": "burn",
+          "dur": 3,
+          "txt": "Sopaipillas recién hechas... ardiendo."
+        }
+      ],
+      "ultimate": {
+        "n": "Para Que Aprendas",
+        "t": "aoe",
+        "d": 275,
+        "col": "#ff8fb1",
+        "shape": "flipflop",
+        "hits": 5,
+        "txt": "Una seguidilla de chancletazos educativos."
+      },
+      "quote": "Para que aprendas, mijito.",
+      "victory": "hips",
+      "outfit": "apron",
+      "height": 0.95,
+      "build": 0.92,
+      "battleSprite": "assets/battle-sprites/rosita.png",
+      "battleSpriteAspect": 0.4762
+    },
+    {
+      "id": "ale",
+      "name": "ALE",
+      "title": "La Estrella",
+      "portrait": "assets/skins/ale.jpg",
+      "thumb": "assets/thumbs/ale.jpg",
+      "palette": {
+        "skin": "#d3a077",
+        "hair": "#211a16",
+        "top": "#1d1d24",
+        "bottom": "#2a2a33",
+        "shoe": "#15151a",
+        "accent": "#48d6ff",
+        "inner": "#e9e9ec"
+      },
+      "hair": "spiky",
+      "accessory": "none",
+      "scale": 1.0,
+      "stats": {
+        "hp": 980,
+        "speed": 5.3,
+        "power": 1.0,
+        "defense": 0.94,
+        "regen": 5.2
+      },
+      "normals": {
+        "name": "Paso de Baile",
+        "color": "#48d6ff",
+        "fx": "sparkle"
+      },
+      "specials": [
+        {
+          "n": "Coreografía",
+          "t": "rush",
+          "d": 120,
+          "c": 25,
+          "col": "#48d6ff",
+          "shape": "dance",
+          "txt": "Una coreografía de golpes sincronizados."
+        },
+        {
+          "n": "Onda de Escenario",
+          "t": "beam",
+          "d": 105,
+          "c": 40,
+          "col": "#8fe8ff",
+          "shape": "wave",
+          "txt": "Una onda de sonido que cruza la arena."
+        }
+      ],
+      "ultimate": {
+        "n": "El Comeback",
+        "t": "beam",
+        "d": 300,
+        "col": "#48d6ff",
+        "shape": "spotlight",
+        "hits": 5,
+        "txt": "El escenario explota en luces y sonido."
+      },
+      "quote": "Esto es un comeback.",
+      "victory": "pose",
+      "outfit": "jacket",
+      "height": 1.0,
+      "build": 1.02,
+      "battleSprite": "assets/battle-sprites/ale.png",
+      "battleSpriteAspect": 0.528
+    },
+    {
+      "id": "benja",
+      "name": "BENJA",
+      "title": "El Elegido",
+      "portrait": "assets/skins/benja.jpg",
+      "thumb": "assets/thumbs/benja.jpg",
+      "palette": {
+        "skin": "#c98f63",
+        "hair": "#241d19",
+        "top": "#2c3a30",
+        "bottom": "#3a4a3a",
+        "shoe": "#1c221c",
+        "accent": "#5dff8a",
+        "inner": "#e9e9ec"
+      },
+      "hair": "spiky",
+      "accessory": "none",
+      "scale": 1.01,
+      "stats": {
+        "hp": 1000,
+        "speed": 5.0,
+        "power": 1.04,
+        "defense": 0.98,
+        "regen": 5.0
+      },
+      "normals": {
+        "name": "Toque Alien",
+        "color": "#5dff8a",
+        "fx": "alien"
+      },
+      "specials": [
+        {
+          "n": "Transformación Alien",
+          "t": "buff",
+          "d": 0,
+          "c": 25,
+          "col": "#5dff8a",
+          "shape": "alien",
+          "dur": 9,
+          "txt": "Se transforma: stats aleatorios por 9s."
+        },
+        {
+          "n": "Rayo Alienígena",
+          "t": "projectile",
+          "d": 105,
+          "c": 40,
+          "col": "#9dffb8",
+          "shape": "orb",
+          "txt": "Un rayo verde de origen desconocido."
+        }
+      ],
+      "ultimate": {
+        "n": "Hora de Transformarse",
+        "t": "beam",
+        "d": 300,
+        "col": "#5dff8a",
+        "shape": "alien",
+        "hits": 6,
+        "txt": "Transformación completa: descarga alienígena."
+      },
+      "quote": "¡Es hora de transformarse!",
+      "victory": "flex",
+      "outfit": "jersey",
+      "height": 1.0,
+      "build": 0.98
+    },
+    {
+      "id": "wenley",
+      "name": "WENLEY",
+      "title": "El Lechero",
+      "portrait": "assets/skins/wenley.jpg",
+      "thumb": "assets/thumbs/wenley.jpg",
+      "palette": {
+        "skin": "#8a5a3b",
+        "hair": "#1a1410",
+        "top": "#6a6a72",
+        "bottom": "#2f3540",
+        "shoe": "#e8e8e8",
+        "accent": "#f5f0e0",
+        "inner": "#e9e9ec"
+      },
+      "hair": "buzz",
+      "accessory": "none",
+      "scale": 1.04,
+      "stats": {
+        "hp": 1010,
+        "speed": 4.9,
+        "power": 1.03,
+        "defense": 1.0,
+        "regen": 4.6
+      },
+      "normals": {
+        "name": "Golpe Lácteo",
+        "color": "#f5f0e0",
+        "fx": "milk"
+      },
+      "specials": [
+        {
+          "n": "Chorro de Leche",
+          "t": "projectile",
+          "d": 95,
+          "c": 25,
+          "col": "#fffaf0",
+          "shape": "milk",
+          "st": "slow",
+          "dur": 2.5,
+          "txt": "Un chorro de leche a presión."
+        },
+        {
+          "n": "Golpes Lácteos",
+          "t": "rush",
+          "d": 120,
+          "c": 40,
+          "col": "#fff4d8",
+          "shape": "milk",
+          "txt": "Combo de golpes con textura cremosa."
+        }
+      ],
+      "ultimate": {
+        "n": "Se Acabó la Leche",
+        "t": "beam",
+        "d": 295,
+        "col": "#fffaf0",
+        "shape": "milk",
+        "hits": 5,
+        "txt": "Un tsunami lácteo arrasa la arena."
+      },
+      "quote": "Se acabó la leche.",
+      "victory": "flex",
+      "outfit": "jersey",
+      "height": 1.06,
+      "build": 0.97,
+      "battleSprite": "assets/battle-sprites/wenley.png",
+      "battleSpriteAspect": 0.4828
+    },
+    {
+      "id": "mono",
+      "name": "MONO",
+      "title": "El Burócrata",
+      "portrait": "assets/skins/mono.jpg",
+      "thumb": "assets/thumbs/mono.jpg",
+      "palette": {
+        "skin": "#c98f63",
+        "hair": "#1d1814",
+        "top": "#2b4a6a",
+        "bottom": "#2f3a48",
+        "shoe": "#1b1e24",
+        "accent": "#e8e2d0",
+        "inner": "#e9e9ec"
+      },
+      "hair": "short",
+      "accessory": "glasses",
+      "scale": 1.0,
+      "stats": {
+        "hp": 990,
+        "speed": 4.9,
+        "power": 1.0,
+        "defense": 1.0,
+        "regen": 4.8
+      },
+      "normals": {
+        "name": "Timbrado",
+        "color": "#e8e2d0",
+        "fx": "paper"
+      },
+      "specials": [
+        {
+          "n": "Papeleo",
+          "t": "projectile",
+          "d": 85,
+          "c": 25,
+          "col": "#f5f0e0",
+          "shape": "docs",
+          "st": "slow",
+          "dur": 2,
+          "txt": "Una pila de formularios que frena al rival."
+        },
+        {
+          "n": "Timbres",
+          "t": "aoe",
+          "d": 70,
+          "c": 40,
+          "col": "#d4c9a8",
+          "shape": "stamp",
+          "st": "stun",
+          "dur": 1.5,
+          "txt": "Timbres que dejan todo en regla y aturdido."
+        }
+      ],
+      "ultimate": {
+        "n": "Vuelva Mañana",
+        "t": "summon",
+        "d": 280,
+        "col": "#e8e2d0",
+        "shape": "docs",
+        "hits": 6,
+        "txt": "Le cae encima toda la oficina."
+      },
+      "quote": "Vuelva mañana.",
+      "victory": "adjustGlasses",
+      "outfit": "suit",
+      "height": 0.99,
+      "build": 1.0,
+      "battleSprite": "assets/battle-sprites/mono.png",
+      "battleSpriteAspect": 0.5071
+    },
+    {
+      "id": "chino",
+      "name": "CHINO",
+      "title": "El Patrón",
+      "portrait": "assets/skins/chino.jpg",
+      "thumb": "assets/thumbs/chino.jpg",
+      "palette": {
+        "skin": "#c08556",
+        "hair": "#1a1512",
+        "top": "#3d4a32",
+        "bottom": "#4a4a3a",
+        "shoe": "#232018",
+        "accent": "#8a9a5b",
+        "inner": "#e9e9ec"
+      },
+      "hair": "buzz",
+      "accessory": "none",
+      "scale": 1.09,
+      "stats": {
+        "hp": 1080,
+        "speed": 4.6,
+        "power": 1.08,
+        "defense": 1.06,
+        "regen": 4.4
+      },
+      "normals": {
+        "name": "Mano Pesada",
+        "color": "#8a9a5b",
+        "fx": "spark"
+      },
+      "specials": [
+        {
+          "n": "Granada de Humo",
+          "t": "aoe",
+          "d": 65,
+          "c": 25,
+          "col": "#9a9a9a",
+          "shape": "smoke",
+          "st": "confuse",
+          "dur": 4,
+          "txt": "Humo espeso: el rival no ve nada."
+        },
+        {
+          "n": "Aquí Mando Yo",
+          "t": "rush",
+          "d": 125,
+          "c": 40,
+          "col": "#c9b06a",
+          "shape": "fist",
+          "txt": "Se lanza con autoridad."
+        }
+      ],
+      "ultimate": {
+        "n": "El Patrón",
+        "t": "rush",
+        "d": 300,
+        "col": "#c9b06a",
+        "shape": "chain",
+        "hits": 6,
+        "txt": "Una paliza de jefe."
+      },
+      "quote": "Aquí mando yo, compa.",
+      "victory": "armsCrossed",
+      "outfit": "vest",
+      "height": 1.08,
+      "build": 1.12,
+      "battleSprite": "assets/battle-sprites/chino.png",
+      "battleSpriteAspect": 0.4479
+    },
+    {
+      "id": "tono",
+      "name": "TOÑO",
+      "title": "El Colorido",
+      "portrait": "assets/skins/tono.jpg",
+      "thumb": "assets/thumbs/tono.jpg",
+      "palette": {
+        "skin": "#c98f63",
+        "hair": "#241d19",
+        "top": "#4a5a3a",
+        "bottom": "#3a4a5a",
+        "shoe": "#2a2a30",
+        "accent": "#ff4fd8",
+        "inner": "#e9e9ec"
+      },
+      "hair": "short",
+      "accessory": "none",
+      "scale": 1.0,
+      "stats": {
+        "hp": 980,
+        "speed": 5.0,
+        "power": 1.01,
+        "defense": 0.97,
+        "regen": 5.0
+      },
+      "normals": {
+        "name": "Golpe Arcoíris",
+        "color": "#ff4fd8",
+        "fx": "rainbow"
+      },
+      "specials": [
+        {
+          "n": "Golpe Arcoíris",
+          "t": "beam",
+          "d": 110,
+          "c": 25,
+          "col": "#ff4fd8",
+          "shape": "rainbow",
+          "txt": "Un puñetazo que deja estela de colores."
+        },
+        {
+          "n": "Indirectas",
+          "t": "aoe",
+          "d": 65,
+          "c": 40,
+          "col": "#c9a8ff",
+          "shape": "speech",
+          "st": "confuse",
+          "dur": 4,
+          "txt": "Indirectas que dan más rabia que daño."
+        }
+      ],
+      "ultimate": {
+        "n": "Te Cacho de Lejos",
+        "t": "beam",
+        "d": 290,
+        "col": "#ffb84f",
+        "shape": "rainbow",
+        "hits": 5,
+        "txt": "Un arcoíris completo directo al rival."
+      },
+      "quote": "Te cacho de lejos.",
+      "victory": "pose",
+      "outfit": "shirt",
+      "height": 1.0,
+      "build": 1.02,
+      "battleSprite": "assets/battle-sprites/tono.png",
+      "battleSpriteAspect": 0.5276
+    },
+    {
+      "id": "bastian",
+      "name": "BASTIÁN",
+      "title": "El Chacal",
+      "portrait": "assets/skins/bastian.jpg",
+      "thumb": "assets/thumbs/bastian.jpg",
+      "palette": {
+        "skin": "#c98f63",
+        "hair": "#1d1814",
+        "top": "#3a3a42",
+        "bottom": "#2a3038",
+        "shoe": "#1a1a1e",
+        "accent": "#ff8a3d",
+        "inner": "#e9e9ec"
+      },
+      "hair": "beanie",
+      "accessory": "none",
+      "scale": 1.02,
+      "stats": {
+        "hp": 1000,
+        "speed": 5.0,
+        "power": 1.02,
+        "defense": 0.99,
+        "regen": 5.0
+      },
+      "normals": {
+        "name": "Chacalazo",
+        "color": "#ff8a3d",
+        "fx": "spark"
+      },
+      "specials": [
+        {
+          "n": "Efecto Aleatorio",
+          "t": "aoe",
+          "d": 80,
+          "c": 25,
+          "col": "#ff8a3d",
+          "shape": "random",
+          "st": "random",
+          "dur": 3,
+          "txt": "Puede quemar, congelar, cegar o confundir."
+        },
+        {
+          "n": "Chacal Noma",
+          "t": "rush",
+          "d": 125,
+          "c": 40,
+          "col": "#ffb06a",
+          "shape": "claw",
+          "txt": "Se lanza como chacal."
+        }
+      ],
+      "ultimate": {
+        "n": "¡Chacal Noma, Papito!",
+        "t": "rush",
+        "d": 300,
+        "col": "#ff8a3d",
+        "shape": "claw",
+        "hits": 7,
+        "txt": "Una seguidilla de zarpazos."
+      },
+      "quote": "¡Chacal noma, papito!",
+      "victory": "flex",
+      "outfit": "hoodie",
+      "height": 1.01,
+      "build": 1.03,
+      "battleSprite": "assets/battle-sprites/bastian.png",
+      "battleSpriteAspect": 0.5128
+    }
+  ]
+}

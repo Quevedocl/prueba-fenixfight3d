@@ -1,0 +1,7 @@
+# Personajes y skins procedurales
+
+FÉNIX FIGHT 3D mantiene Three.js y el roster definido en `juego/assets/characters.json`. Los personajes de combate se construyen por código en `juego/js/procedural-character.js` con piezas modulares articulables, paletas por luchador, mapas Canvas compartidos, materiales PBR, rim/toon shader, outline selectivo, accesorios y auras. Los valores globales ajustables de contorno, rim, contraste toon y tamaño de microtextura están en `PROCEDURAL_LOOK` al inicio del constructor.
+
+`juego/js/character-preview.js` genera y cachea retratos PNG transparentes a partir del mismo constructor 3D, para que el personaje enfocado en selección, VS, HUD y resultados coincida con su apariencia de combate. Si ambos jugadores escogen el mismo luchador, `withPaletteVariant()` genera una variante de color visual para P2; no cambia estadísticas, habilidades ni roster. La inicialización y limpieza de geometrías temporales se realiza desde `Fighter.dispose()`.
+
+Las tarjetas no enfocadas de selección y la pantalla de arranque conservan retratos JPG preexistentes para evitar renderizar el roster completo a la vez y mantener el coste de GPU acotado. No se añadieron modelos, sprites ni arte externo, ni se eliminaron luchadores o skins. El renderizado aplica iluminación y tone mapping ya existentes; no se agregó bloom pesado. El objetivo es contener el coste y adaptar calidad, pero no se garantiza 60 FPS en todo hardware: la medición con Chromium/SwiftShader es software y no representa una GPU física.

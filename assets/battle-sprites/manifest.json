@@ -1,0 +1,268 @@
+{
+  "manu": {
+    "path": "assets/battle-sprites/manu.png",
+    "source": "manu.PNG",
+    "size": [
+      247,
+      486
+    ],
+    "component_bbox": [
+      50,
+      5,
+      225,
+      470
+    ]
+  },
+  "jp": {
+    "path": "assets/battle-sprites/jp.png",
+    "source": "jp.PNG",
+    "size": [
+      314,
+      700
+    ],
+    "component_bbox": [
+      22,
+      9,
+      282,
+      675
+    ]
+  },
+  "marrio": {
+    "path": "assets/battle-sprites/marrio.png",
+    "source": "marrio.PNG",
+    "size": [
+      222,
+      431
+    ],
+    "component_bbox": [
+      23,
+      1,
+      202,
+      420
+    ]
+  },
+  "mati": {
+    "path": "assets/battle-sprites/mati.png",
+    "source": "mati.PNG",
+    "size": [
+      260,
+      496
+    ],
+    "component_bbox": [
+      48,
+      13,
+      238,
+      474
+    ]
+  },
+  "tata": {
+    "path": "assets/battle-sprites/tata.png",
+    "source": "tata.PNG",
+    "size": [
+      241,
+      392
+    ],
+    "component_bbox": [
+      57,
+      8,
+      223,
+      375
+    ]
+  },
+  "gaston": {
+    "path": "assets/battle-sprites/gaston.png",
+    "source": "gaston.PNG",
+    "size": [
+      242,
+      444
+    ],
+    "component_bbox": [
+      41,
+      12,
+      222,
+      424
+    ]
+  },
+  "pitu": {
+    "path": "assets/battle-sprites/pitu.png",
+    "source": "pitu.PNG",
+    "size": [
+      226,
+      463
+    ],
+    "component_bbox": [
+      39,
+      5,
+      204,
+      447
+    ]
+  },
+  "tio_rene": {
+    "path": "assets/battle-sprites/tio_rene.png",
+    "source": "tio rene.PNG",
+    "size": [
+      253,
+      452
+    ],
+    "component_bbox": [
+      27,
+      5,
+      233,
+      437
+    ]
+  },
+  "rafa": {
+    "path": "assets/battle-sprites/rafa.png",
+    "source": "rafa.PNG",
+    "size": [
+      263,
+      477
+    ],
+    "component_bbox": [
+      27,
+      4,
+      241,
+      462
+    ]
+  },
+  "cesar": {
+    "path": "assets/battle-sprites/cesar.png",
+    "source": "cesar.PNG",
+    "size": [
+      226,
+      451
+    ],
+    "component_bbox": [
+      19,
+      8,
+      206,
+      433
+    ]
+  },
+  "juanito": {
+    "path": "assets/battle-sprites/juanito.png",
+    "source": "juanito.PNG",
+    "size": [
+      239,
+      494
+    ],
+    "component_bbox": [
+      53,
+      5,
+      217,
+      478
+    ]
+  },
+  "alonso": {
+    "path": "assets/battle-sprites/alonso.png",
+    "source": "alonso.PNG",
+    "size": [
+      202,
+      395
+    ],
+    "component_bbox": [
+      41,
+      6,
+      184,
+      380
+    ]
+  },
+  "rosita": {
+    "path": "assets/battle-sprites/rosita.png",
+    "source": "rosita.PNG",
+    "size": [
+      210,
+      441
+    ],
+    "component_bbox": [
+      22,
+      7,
+      190,
+      424
+    ]
+  },
+  "ale": {
+    "path": "assets/battle-sprites/ale.png",
+    "source": "ale.PNG",
+    "size": [
+      245,
+      464
+    ],
+    "component_bbox": [
+      32,
+      5,
+      223,
+      448
+    ]
+  },
+  "wenley": {
+    "path": "assets/battle-sprites/wenley.png",
+    "source": "wenley.PNG",
+    "size": [
+      224,
+      464
+    ],
+    "component_bbox": [
+      35,
+      3,
+      202,
+      450
+    ]
+  },
+  "mono": {
+    "path": "assets/battle-sprites/mono.png",
+    "source": "mono.PNG",
+    "size": [
+      214,
+      422
+    ],
+    "component_bbox": [
+      55,
+      5,
+      194,
+      407
+    ]
+  },
+  "chino": {
+    "path": "assets/battle-sprites/chino.png",
+    "source": "chino.PNG",
+    "size": [
+      228,
+      509
+    ],
+    "component_bbox": [
+      36,
+      7,
+      204,
+      490
+    ]
+  },
+  "bastian": {
+    "path": "assets/battle-sprites/bastian.png",
+    "source": "bastian.PNG",
+    "size": [
+      220,
+      429
+    ],
+    "component_bbox": [
+      24,
+      1,
+      200,
+      418
+    ]
+  },
+  "tono": {
+    "path": "assets/battle-sprites/tono.png",
+    "source": "ton╠âo.PNG (nombre de archivo mal codificado en ZIP)",
+    "size": [
+      229,
+      434
+    ],
+    "component_bbox": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

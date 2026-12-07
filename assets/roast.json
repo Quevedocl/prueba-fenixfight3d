@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "note": "Datos de ejemplo pendientes de completar con anécdotas autorizadas. No inventar datos personales.",
+  "characters": {
+    "manu": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "manin": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "jp": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "marrio": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "mati": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "tata": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "gaston": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "pitu": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "tio_rene": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "rafa": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "cesar": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "juanito": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "alonso": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "rosita": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "ale": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "benja": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "wenley": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "mono": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "chino": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "tono": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    },
+    "bastian": {
+      "entrada": "[PENDIENTE: frase de entrada autorizada]",
+      "victoria": "[PENDIENTE: frase de victoria autorizada]",
+      "burlaGanar": "[PENDIENTE: roast cariñoso autorizado]",
+      "burlaPerder": "[PENDIENTE: respuesta de derrota autorizada]",
+      "remates": {
+        "fatality": "[PENDIENTE]",
+        "cagality": "[PENDIENTE]",
+        "humillacion": "[PENDIENTE]"
+      },
+      "datosPendientes": [
+        "Agregar 2 o 3 anécdotas autorizadas por el usuario"
+      ]
+    }
+  }
+}

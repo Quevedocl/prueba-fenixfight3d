@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>FENIX FIGHT 3D — Duelo de la Casa Fénix</title>
+<link rel="stylesheet" href="css/style.css?v=11">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div id="app">
+  <canvas id="gl"></canvas>
+  <div id="vignette"></div>
+  <div id="flash"></div>
+  <div id="slowfx"></div>
+  <div id="speedlines"></div>
+  <div id="grain"></div>
+  <pre id="perf-hud" class="hidden" aria-live="polite"></pre>
+
+  <div id="ui">
+
+    <!-- ===== BOOT / TITLE ===== -->
+    <section id="screen-boot" class="screen">
+      <div class="boot-bg"></div>
+      <div class="boot-roster" id="boot-roster" aria-hidden="true"></div>
+      <img class="boot-fighter boot-f1" src="assets/skins/manu.jpg?v=10" alt="">
+      <img class="boot-fighter boot-f2" src="assets/skins/pitu.jpg?v=10" alt="">
+      <div class="boot-wrap">
+        <div class="logo-block">
+          <div class="logo-kicker">CASA FÉNIX PRESENTA</div>
+          <h1 class="logo"><span class="l1">FENIX</span><span class="l2">FIGHT</span><em>3D</em></h1>
+          <div class="logo-sub">DUELO DE LA CASA FÉNIX · 1 VS 1 LOCAL</div>
+        </div>
+
+        <div class="ready-row">
+          <div class="ready-card" id="ready-1">
+            <div class="rc-tag">JUGADOR 1</div>
+            <div class="rc-main" id="ready-1-txt">ESPERANDO…</div>
+            <div class="rc-pad" id="ready-1-pad">Mando 1 · WASD</div>
+          </div>
+          <div class="vs-badge">VS</div>
+          <div class="ready-card" id="ready-2">
+            <div class="rc-tag">JUGADOR 2</div>
+            <div class="rc-main" id="ready-2-txt">ESPERANDO…</div>
+            <div class="rc-pad" id="ready-2-pad">Mando 2 · Flechas</div>
+          </div>
+        </div>
+
+        <div class="press-any" id="press-any">PRESIONA CUALQUIER BOTÓN</div>
+        <div class="boot-foot">
+          <span>2 JUGADORES · SIN IA · SIN ONLINE</span>
+          <span>MEJOR DE 3 · CALIDAD ADAPTABLE</span>
+          <span id="boot-status">CARGANDO…</span><span class="version-badge">v9.2</span><span class="motion-note">AVISO: DESTELLOS Y SACUDIDAS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CHARACTER SELECT ===== -->
+    <section id="screen-select" class="screen hidden">
+      <header class="sel-head">
+        <div class="sel-title">ELIGE TU <b>LUCHADOR</b><small>FENIX FIGHT 3D · VERSUS</small></div>
+        <div class="sel-round" id="sel-hint">J1: WASD + J confirmar · J2: Flechas + N confirmar</div>
+      </header>
+      <div class="sel-body">
+        <aside class="pick-panel p1" id="panel-1">
+          <div class="pp-tag">JUGADOR 1</div>
+          <div class="pp-portrait"><img id="p1-img" alt=""><div class="pp-lock hidden" id="p1-lock">LISTO</div></div>
+          <div class="pp-name" id="p1-name">—</div>
+          <div class="pp-quote" id="p1-quote"></div>
+          <div class="stats" id="p1-stats"></div>
+        </aside>
+
+        <div class="grid-wrap">
+          <div class="roster-grid" id="roster-grid"></div>
+          <div class="grid-info">
+            <div class="gi-name" id="hover-name">SELECCIONA UN LUCHADOR</div>
+            <div class="gi-specials" id="hover-specials"></div>
+          </div>
+        </div>
+
+        <aside class="pick-panel p2" id="panel-2">
+          <div class="pp-tag">JUGADOR 2</div>
+          <div class="pp-portrait"><img id="p2-img" alt=""><div class="pp-lock hidden" id="p2-lock">LISTO</div></div>
+          <div class="pp-name" id="p2-name">—</div>
+          <div class="pp-quote" id="p2-quote"></div>
+          <div class="stats" id="p2-stats"></div>
+        </aside>
+      </div>
+      <footer class="sel-foot">
+        <span><kbd>WASD</kbd>/<kbd>←↑↓→</kbd> mover</span>
+        <span><kbd>J</kbd>/<kbd>N</kbd> confirmar</span>
+        <span><kbd>L</kbd>/<kbd>B</kbd> volver</span>
+        <span><kbd>Y</kbd>/<kbd>H</kbd> aleatorio</span>
+        <span><kbd>ENTER</kbd>/<kbd>T</kbd> pausa</span>
+      </footer>
+    </section>
+
+    <!-- ===== ARENA SELECT ===== -->
+    <section id="screen-arena" class="screen hidden">
+      <div class="arena-head">ELIGE LA <b>ARENA</b></div>
+      <div class="arena-sub" id="arena-sub">JUGADOR 1 ELIGE EL ESCENARIO</div>
+      <div class="arena-stage">
+        <div class="arena-preview" id="arena-preview"></div>
+        <div class="arena-cards" id="arena-cards"></div>
+      </div>
+      <div class="arena-foot">Mueve con el stick o flechas · Confirma con <kbd>J</kbd> / <kbd>N</kbd> o <kbd>CUADRADO</kbd></div>
+    </section>
+
+    <!-- ===== FIGHT HUD ===== -->
+    <section id="screen-fight" class="screen hidden">
+      <div class="hud">
+        <div class="hud-side left">
+          <div class="hud-portrait"><img id="hud-p1-img" alt=""><div class="hud-pnum">1P</div></div>
+          <div class="hud-bars">
+            <div class="hud-top"><span class="hud-name" id="hud-p1-name">—</span><span class="hud-hp" id="hud-p1-hp">1000</span></div>
+            <div class="bar hp"><i id="hud-p1-hpbar"></i><u id="hud-p1-hpghost"></u></div>
+            <div class="bar en"><i id="hud-p1-enbar"></i></div>
+            <div class="pips" id="hud-p1-pips"><b></b><b></b></div>
+          </div>
+        </div>
+
+        <div class="hud-center">
+          <div class="round-label" id="hud-round">ROUND 1</div>
+          <div class="timer" id="hud-timer">90</div>
+          <div class="timer-bar"><i id="hud-timerbar"></i></div>
+        </div>
+
+        <div class="hud-side right">
+          <div class="hud-bars">
+            <div class="hud-top"><span class="hud-hp" id="hud-p2-hp">1000</span><span class="hud-name" id="hud-p2-name">—</span></div>
+            <div class="bar hp r"><i id="hud-p2-hpbar"></i><u id="hud-p2-hpghost"></u></div>
+            <div class="bar en r"><i id="hud-p2-enbar"></i></div>
+            <div class="pips r" id="hud-p2-pips"><b></b><b></b></div>
+          </div>
+          <div class="hud-portrait"><img id="hud-p2-img" alt=""><div class="hud-pnum">2P</div></div>
+        </div>
+      </div>
+
+      <div class="combo left hidden" id="combo-1"><b>0</b><span>GOLPES</span></div>
+      <div class="combo right hidden" id="combo-2"><b>0</b><span>GOLPES</span></div>
+
+      <div class="fight-hints" id="fight-hints"></div>
+      <div class="energy-flash hidden" id="energy-flash">DEFINITIVO LISTO</div>
+    </section>
+
+    <!-- ===== INTRO CINEMÁTICA ESPECIAL MANIN / MONO ===== -->
+    <div id="story-dialog" class="story-cinematic hidden" role="dialog" aria-modal="true" aria-labelledby="story-title">
+      <div class="story-cine-backdrop" id="story-cine-backdrop" aria-hidden="true"></div>
+      <div class="story-cine-bar top" aria-hidden="true"></div>
+      <div class="story-cine-bar bottom" aria-hidden="true"></div>
+      <div class="story-cine-heading"><span>CASA FÉNIX · ARCHIVO DE RIVALIDADES</span><h2 id="story-title">CUENTA PENDIENTE</h2></div>
+      <div class="story-stage" aria-hidden="true">
+        <figure class="story-character manin" id="story-manin">
+          <img src="assets/skins/manin.jpg?v=10" alt="">
+          <figcaption>MANIN <small>LA MENTE FRÍA</small></figcaption>
+        </figure>
+        <div class="story-vs">VS</div>
+        <figure class="story-character mono" id="story-mono">
+          <img src="assets/skins/mono.jpg?v=10" alt="">
+          <figcaption>MONO <small>EL BURÓCRATA</small></figcaption>
+        </figure>
+      </div>
+      <div class="story-subtitles">
+        <div class="story-line" id="story-row-1"><span class="story-speaker manin">MANIN</span><p id="story-line-1"></p></div>
+        <div class="story-line" id="story-row-2"><span class="story-speaker mono">MONO</span><p id="story-line-2"></p></div>
+        <div class="story-controls"><span class="story-caption">INTRODUCCIÓN · ENCUENTRO ESPECIAL</span><button class="story-continue" id="story-continue" type="button">SALTAR INTRODUCCIÓN</button></div>
+      </div>
+    </div>
+
+    <!-- ===== ROUND BANNER ===== -->
+    <div id="round-banner" class="hidden">
+      <div class="rb-small" id="rb-small">ROUND 1</div>
+      <div class="rb-big" id="rb-big">¡PELEA!</div>
+    </div>
+
+    <!-- ===== CINEMATIC OVERLAY ===== -->
+    <div id="cinematic" class="hidden">
+      <div class="cine-bars top"></div>
+      <div class="cine-bars bottom"></div>
+      <div class="cine-name" id="cine-name">DEFINITIVO</div>
+      <div class="cine-move" id="cine-move">—</div>
+      <div class="cine-flash"></div>
+    </div>
+
+    <!-- ===== PAUSE ===== -->
+    <div id="pause" class="overlay hidden">
+      <div class="panel">
+        <h2>PAUSA</h2>
+        <div class="menu" id="pause-menu"></div>
+        <div class="panel-foot">Navega con stick/flechas · Confirma con <kbd>X</kbd> / <kbd>J</kbd> / <kbd>N</kbd> · <kbd>OPTIONS</kbd> / <kbd>ENTER</kbd> para volver</div>
+      </div>
+    </div>
+
+    <!-- ===== REMAP ===== -->
+    <div id="remap" class="overlay hidden">
+      <div class="panel wide">
+        <h2>CONTROLES</h2>
+        <div class="remap-cols" id="remap-cols"></div>
+        <div class="remap-status" id="remap-status">Selecciona una acción y presiona el botón que quieras asignar.</div>
+        <div class="remap-buttons">
+          <button class="btn ghost" id="remap-reset">RESTABLECER</button>
+          <button class="btn" id="remap-back">VOLVER</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== RESULTS ===== -->
+    <section id="screen-results" class="screen hidden">
+      <div class="res-wrap">
+        <div class="res-left">
+          <div class="res-kicker">GANADOR DEL COMBATE</div>
+          <div class="res-name" id="res-name">—</div>
+          <div class="res-quote" id="res-quote">“—”</div>
+          <div class="res-menu" id="res-menu"></div>
+        </div>
+        <div class="res-portrait"><img id="res-img" alt=""><div class="res-glow"></div></div>
+      </div>
+    </section>
+
+    <!-- ===== ERROR / LOADING ===== -->
+    <div id="loading" class="loading">
+      <div class="ld-flame"></div>
+      <div class="ld-txt">ENCENDIENDO LA LLAMA…</div>
+    </div>
+  </div>
+</div>
+<script type="module" src="js/main.js?v=11"></script>
+</body>
+</html>

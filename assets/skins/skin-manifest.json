@@ -1,0 +1,10 @@
+{
+  "version": 7,
+  "route": "original-full-image-selection+skeletal-3d-combat",
+  "sourceOfTruth": "assets/skins/<id>.jpg",
+  "selection": "Full original JPG, contain fit, CSS gradient mask and motion effects; no automatic crop.",
+  "combatBase": "assets/models/fenix_base.glb",
+  "combatCustomization": "characters.json palette, procedural hair/accessories/outfits and proportions over the shared skeletal base.",
+  "automaticCutoutsUsed": false,
+  "facialTexture": "not applied: GLB has no UV/TEXCOORD_0, texture map or separate facial mesh."
+}
